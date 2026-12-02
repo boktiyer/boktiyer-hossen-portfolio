@@ -23,6 +23,22 @@ export type Project = {
 
 export const projects: Project[] = [
   {
+    title: "Chatgaiya Bhoj — Restaurant Website",
+    description:
+      "A website for a Chattogram restaurant serving mezbani, kala bhuna, kacchi, burgers and fried chicken. It has an online menu with a cart and ordering, table booking, a user account, an installable app, and a bilingual (Bangla and English) interface.",
+    tags: ["Restaurant", "Online Ordering", "Table Booking", "PWA", "Bilingual UI", "Vercel"],
+    liveUrl: "https://chatgaiya-bhoj.vercel.app/",
+    image: "/images/projects/chatgaiya-bhoj.png",
+  },
+  {
+    title: "Fresh Karnaphuli Market — Online Grocery Store",
+    description:
+      "An online grocery store in Chattogram for fresh fruits, vegetables, fish, meat and milk. It has a shop with categories, timed offers, a cart and account, home delivery, cash on delivery or bKash/Nagad payment, an installable app, and a bilingual (Bangla and English) interface.",
+    tags: ["E-commerce", "Grocery", "PWA", "Bilingual UI", "Vercel"],
+    liveUrl: "https://fresh-karnaphuli-market.vercel.app/",
+    image: "/images/projects/fresh-karnaphuli-market.png",
+  },
+  {
     title: "Alpa Zone BD — E-commerce Website",
     description:
       "An online fashion store for men's, women's and baby clothing and accessories. It has product search, category pages, a wishlist and cart, order tracking, cash on delivery, an admin panel, and a bilingual (English and Bangla) interface.",
